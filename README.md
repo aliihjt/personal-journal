@@ -3,6 +3,8 @@ Project Description
 
 Personal Journal is a simple web-based journaling application built using HTML, CSS, and JavaScript. It allows users to keep track of their daily thoughts, moods, and the music they are listening to, as well as provide a space for self-reflection. Users can save and view their journal entries, edit or delete them, and have the data persist through local storage. This project is designed to be a lightweight, user-friendly tool for personal journaling.
 
+<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+
 
 Features
 
